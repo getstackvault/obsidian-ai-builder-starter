@@ -1,0 +1,32 @@
+{
+  "main": {
+    "id": "lite-main",
+    "type": "split",
+    "direction": "vertical",
+    "children": [
+      {
+        "id": "lite-tabs",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "lite-leaf",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "START-HERE.md",
+                "mode": "preview",
+                "source": false
+              }
+            },
+            "title": "START-HERE"
+          }
+        ]
+      }
+    ]
+  },
+  "active": "lite-leaf",
+  "lastOpenFiles": [
+    "START-HERE.md"
+  ]
+}
